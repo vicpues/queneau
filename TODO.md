@@ -1,8 +1,24 @@
 # POR HACER
 
+## MÉTODOS PÚBLICOS
+
+- Crear palabra:
+  - INPUTS:
+    - numeroSilabas
+    - posicionAcento
+    - categoria:
+      - sustantivo { raiz ; genero ; numero ; propioComun ; definicion }
+      - adjetivo { raiz ; generoValido ; numeroValido ; definicion }
+      - verbo { raiz ; conjugacion ; transitivo ; pronominalidad ; idiomaDeOrigen ; coloquial ; definicion }
+
+- Crear raíz
+- transcribir fonéticamente
+- Silabar
+- Crear derivadas (género, número, compuestas...)
+- Conjugar
+
 ## LISTA
 
-- [_] Silabar
 - [_] Rellenar README
 
 ## MODELO
