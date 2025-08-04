@@ -1,0 +1,21 @@
+{
+    "name": "queneau",
+    "version": "1.0.0",
+    "description": "An algorithm to create new, non-existant words in Spanish",
+    "license": "MIT",
+    "author": "vicpues",
+    "type": "commonjs",
+    "main": "index.js",
+    "scripts": {
+        "test": "jest",
+        "watch": "jest --watchAll --maxWorkers=4",
+        "lint": "eslint . --cache --cache-location ./node_modules/.cache/eslint",
+        "prettier": "prettier . '!**/*.md' --write --cache --cache-location ./node_modules/.cache/prettier | grep -v \"unchanged\" | xargs"
+    },
+    "devDependencies": {
+        "@types/jest": "^30.0.0",
+        "eslint": "^9.32.0",
+        "jest": "^30.0.5",
+        "prettier": "^3.6.2"
+    }
+}
