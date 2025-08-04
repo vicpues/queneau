@@ -9,7 +9,8 @@
     "scripts": {
         "test": "jest",
         "watch": "jest --watchAll --maxWorkers=4",
-        "lint": "eslint . --cache --cache-location ./node_modules/.cache/eslint",
+        "lint": "npm run prettier ; npm run eslint",
+        "eslint": "eslint . --cache --cache-location ./node_modules/.cache/eslint",
         "prettier": "prettier . '!**/*.md' --write --cache --cache-location ./node_modules/.cache/prettier | grep -v \"unchanged\" | xargs"
     },
     "devDependencies": {
